@@ -13,7 +13,8 @@ and things I haven't quite figured out yet.
 
 ### Contributions
 
-[AstrBot](https://github.com/AstrBotDevs/AstrBot)
+- [AstrBot](https://github.com/AstrBotDevs/AstrBot)
+- [LangBot](https://github.com/langbot-app/LangBot)
 
 ---
 
