@@ -15,7 +15,6 @@ University student · Independent developer · Open-source contributor
 ## Open Source
 
 - Contributor to [AstrBot](https://github.com/AstrBotDevs/AstrBot).
-- Recipient of the [OpenAI Codex for Open Source](https://openai.com/form/codex-for-oss/) grant.
 
 ## Exploring AI-Native Development
 
