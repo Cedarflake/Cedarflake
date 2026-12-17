@@ -2,9 +2,6 @@
 
 University student · Independent developer · Open-source contributor
 
-> Exploring what individuals can create when ideas,
-> design, and autonomous coding agents come together.
-
 ## Selected Projects
 
 | Project | Description |
@@ -16,16 +13,6 @@ University student · Independent developer · Open-source contributor
 
 - Contributor to [AstrBot](https://github.com/AstrBotDevs/AstrBot).
 
-## Exploring AI-Native Development
+## Development Approach
 
-My work focuses on human-directed, AI-driven software engineering,
-where humans shape the product vision and coding agents carry out
-substantial portions of the engineering process.
-
-Through this approach, I explore the capabilities of autonomous
-coding agents, contribute to the broader open-source ecosystem,
-and work toward lowering the barriers to software creation.
-
----
-
-<sub>Thoughtful software. Open exploration. Human ideas, AI-assisted creation.</sub>
+I use coding agents for implementation, testing, and iteration, while focusing on product design and quality assurance.
