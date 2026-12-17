@@ -1,14 +1,13 @@
-# Hi, I'm Cedarflake.
+# Cedarflake
 
-University student · Independent developer · Open-source contributor
+### Projects
 
-## Selected Projects
+**[Ame](https://github.com/Cedarflake/Cedarflake-Ame)**  
+Local-first photo management.
 
-| Project | Description |
-| :--- | :--- |
-| [**Ame**](https://github.com/Cedarflake/Cedarflake-Ame) | A local-first photo library for browsing, discovering, and organizing images. |
-| [**Shizuku**](https://github.com/Cedarflake/Cedarflake-Shizuku) | A local music player exploring expressive motion and audio-driven visualization. |
+**[Shizuku](https://github.com/Cedarflake/Cedarflake-Shizuku)**  
+Local music player.
 
-## Open Source
+### Contributions
 
-- Contributor to [AstrBot](https://github.com/AstrBotDevs/AstrBot).
+[AstrBot](https://github.com/AstrBotDevs/AstrBot)
