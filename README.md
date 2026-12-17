@@ -12,7 +12,3 @@ University student · Independent developer · Open-source contributor
 ## Open Source
 
 - Contributor to [AstrBot](https://github.com/AstrBotDevs/AstrBot).
-
-## Development Approach
-
-I use coding agents for implementation, testing, and iteration, while focusing on product design and quality assurance.
